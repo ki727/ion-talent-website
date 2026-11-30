@@ -1898,8 +1898,8 @@
   .ion-role-detail .ion-quick-apply p:first-child { font-size: 0.75rem; line-height: 1.25; }
   .ion-role-detail .ion-quick-apply p + p { margin-top: 0.125rem; font-size: 0.6875rem; line-height: 1.15; }
   .ion-role-detail .ion-job-body { padding: 0.625rem 1.5rem 1rem !important; }
-  .ion-role-detail .ion-role-description-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0.75rem 1.5rem !important; }
-  .ion-role-detail .ion-role-description-grid > .ion-role-overview { grid-column: 1 / -1; }
+  .ion-role-detail .ion-role-description-grid { display: flex; flex-direction: column; gap: 0.625rem !important; }
+  .ion-role-detail .ion-role-description-grid > section { width: 100%; min-width: 0; }
   .ion-role-detail .ion-role-description-grid > section + section { margin: 0 !important; padding-top: 0.625rem !important; }
   .ion-role-detail .ion-job-body h2 { margin-bottom: 0.375rem !important; font-size: 0.6875rem !important; }
   .ion-role-detail .ion-job-body p,
