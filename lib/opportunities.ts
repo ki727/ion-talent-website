@@ -88,6 +88,39 @@ export const SENIORITIES: string[] = [
 ]
 
 export const opportunities: Opportunity[] = [
+  {
+    id: "business-development-manager-cybersecurity",
+    slug: "business-development-manager-cybersecurity",
+    title: "Business Development Manager – Cybersecurity",
+    status: "Live Opportunity",
+    function: "Technology Sales",
+    sector: "Cybersecurity / Technology Sales",
+    locationLabel: "Dubai",
+    employmentLabel: "Permanent",
+    employmentTypes: [
+      "Permanent"
+    ],
+    seniority: "Manager",
+    salaryRange: "To be discussed",
+    description: "Regional business development opportunity focused on cybersecurity, compliance and professional assurance services across the GCC.",
+    overview: "ION Talent is inviting expressions of interest from experienced commercial professionals for a Dubai-based business development opportunity with a regional GCC remit. The role focuses on growing enterprise revenue through cybersecurity, compliance, certification and related professional services. We are particularly interested in individuals with an established regional network and a demonstrable record of winning new business.",
+    responsibilities: [
+      "Generate new business and develop strategic accounts across the GCC",
+      "Identify opportunities for cybersecurity, information security, compliance and management-system assurance services",
+      "Own the commercial sales cycle from prospecting and qualification through proposals, negotiation and contract award",
+      "Build relationships with senior technology, risk, compliance and procurement stakeholders across enterprise and public-sector organisations",
+      "Maintain an accurate pipeline, revenue forecast and territory plan, working closely with technical and delivery teams"
+    ],
+    requirements: [
+      "12+ years of B2B services sales or business development experience, with evidence of personally winning enterprise contracts",
+      "Commercial experience in cybersecurity services, management-system certification, risk advisory, business assurance or IT and cloud consultancy",
+      "Familiarity with ISO 27001 and related compliance, information security or independent assurance services",
+      "Established GCC customer relationships and a strong track record of new business acquisition and revenue growth",
+      "Experience managing complex tenders, commercial proposals, negotiations and CRM-based sales forecasting",
+      "Strong communication and stakeholder management skills, with flexibility to travel across the GCC"
+    ],
+    packageNotes: "Compensation and benefits to be discussed during the recruitment process."
+  },
   // ── Finance ──────────────────────────────────────────────────────────────
   {
     id: "cfo-finance-director",
