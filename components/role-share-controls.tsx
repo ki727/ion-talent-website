@@ -10,12 +10,7 @@ interface RoleShareControlsProps {
   roleUrl: string
 }
 
-/**
- * Public sharing controls — only ever rendered by the parent page when
- * isShareable(opportunity) is true (a genuine, confirmed live vacancy).
- * ION Talent Network / pipeline roles never get this component at all, so
- * there is no separate gate to forget here.
- */
+/** Public opportunity-link sharing; this does not confer live-vacancy status. */
 export function RoleShareControls({ roleUrl }: RoleShareControlsProps) {
   const [copied, setCopied] = useState(false)
 

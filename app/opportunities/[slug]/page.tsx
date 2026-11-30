@@ -9,7 +9,7 @@ import { QuickApplyIndicator } from "@/components/quick-apply-indicator"
 import { StickyApplyCta } from "@/components/sticky-apply-cta"
 import { RoleShareControls } from "@/components/role-share-controls"
 import { opportunities, isLiveVacancy, isShareable, getRoleTypeLabel, getApplyCtaLabel } from "@/lib/opportunities"
-import { SITE_URL, SOCIAL_PREVIEW_IMAGE } from "@/lib/site-config"
+import { SITE_URL } from "@/lib/site-config"
 import { IonLiquidAtmosphere } from "@/components/ion-liquid-atmosphere"
 
 const NETWORK_OG_DESCRIPTION =
@@ -23,63 +23,29 @@ function getOpportunity(slug: string) {
   return opportunities.find((o) => o.slug === slug)
 }
 
-function getSocialRoleTitle(title: string) {
-  return title.split(" / ").at(-1) ?? title
-}
-
 export function generateMetadata({ params }: RolePageProps): Metadata {
   const opportunity = getOpportunity(params.slug)
-  if (!opportunity) {
-    return { title: "Role Not Found | ION Talent" }
-  }
+  if (!opportunity) return { title: "Role Not Found | ION Talent" }
 
   const pageTitle = `${opportunity.title} | ION Talent`
   const canonical = `${SITE_URL}/opportunities/${opportunity.slug}`
-  const socialTitle = `${getSocialRoleTitle(opportunity.title)} – ${opportunity.locationLabel} | ION Talent`
-
-  // Network/pipeline roles must never look like a confirmed vacancy when
-  // shared or previewed on social platforms — only a genuine, explicitly
-  // shareable live vacancy gets a role-specific social preview.
-  if (!isShareable(opportunity)) {
-    return {
-      title: pageTitle,
-      description: NETWORK_OG_DESCRIPTION,
-      alternates: { canonical },
-      openGraph: {
-        title: socialTitle,
-        description: NETWORK_OG_DESCRIPTION,
-        images: [SOCIAL_PREVIEW_IMAGE],
-        type: "website",
-        url: canonical,
-        siteName: "ION Talent",
-      },
-      twitter: {
-        card: "summary_large_image",
-        title: socialTitle,
-        description: NETWORK_OG_DESCRIPTION,
-        images: [SOCIAL_PREVIEW_IMAGE],
-      },
-    }
+  const socialTitle = `${opportunity.title} – ${opportunity.locationLabel} | ION Talent`
+  const description = isLiveVacancy(opportunity) ? opportunity.description : NETWORK_OG_DESCRIPTION
+  // Every opportunity gets the same visual brand. Only verified live
+  // vacancies retain JobPosting markup and the live-application CTA.
+  const image = {
+    url: `${canonical}/opengraph-image?v=3`,
+    width: 1200,
+    height: 630,
+    type: "image/png",
+    alt: `${opportunity.title} | ${opportunity.locationLabel} | ION Talent`,
   }
-
   return {
     title: pageTitle,
-    description: opportunity.description,
+    description,
     alternates: { canonical },
-    openGraph: {
-      title: socialTitle,
-      description: opportunity.description,
-      images: [SOCIAL_PREVIEW_IMAGE],
-      type: "website",
-      url: canonical,
-      siteName: "ION Talent",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: socialTitle,
-      description: opportunity.description,
-      images: [SOCIAL_PREVIEW_IMAGE],
-    },
+    openGraph: { title: socialTitle, description, images: [image], type: "website", url: canonical, siteName: "ION Talent" },
+    twitter: { card: "summary_large_image", title: socialTitle, description, images: [image] },
   }
 }
 
@@ -158,8 +124,8 @@ export default function RolePage({ params }: RolePageProps) {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
 
-              {/* Only a genuine, explicitly shareable live vacancy gets public share controls. */}
-              {isShareable(opportunity) && <RoleShareControls roleUrl={roleUrl} />}
+              {/* Public opportunity links may be shared without changing vacancy status. */}
+              {opportunity.status !== "Paused" && <RoleShareControls roleUrl={roleUrl} />}
                 </div>
                 <QuickApplyIndicator label={isLiveVacancy(opportunity) ? "Apply in under 60 seconds" : "Register interest in under 60 seconds"} />
               </div>
