@@ -224,24 +224,18 @@ export default function RolePage({ params }: RolePageProps) {
 
             <section className="border-t border-gray-100 pt-10 xl:pt-6">
               <h2 className="ion-card-eyebrow mb-3">Responsibilities</h2>
-              <ul className="space-y-2">
+              <ul className="ion-jd-bullets ion-jd-bullets--teal" role="list">
                 {opportunity.responsibilities.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2.5 text-base text-gray-600">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ion-teal" aria-hidden="true" />
-                    {item}
-                  </li>
+                  <li key={i} className="text-base text-gray-600">{item.replace(/^\s*[•●▪◦‣]\s*/u, "")}</li>
                 ))}
               </ul>
             </section>
 
             <section className="border-t border-gray-100 pt-10 xl:pt-6">
               <h2 className="ion-card-eyebrow mb-3">Requirements</h2>
-              <ul className="space-y-2">
+              <ul className="ion-jd-bullets ion-jd-bullets--violet" role="list">
                 {opportunity.requirements.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2.5 text-base text-gray-600">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ion-violet" aria-hidden="true" />
-                    {item}
-                  </li>
+                  <li key={i} className="text-base text-gray-600">{item.replace(/^\s*[•●▪◦‣]\s*/u, "")}</li>
                 ))}
               </ul>
             </section>
