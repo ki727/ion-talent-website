@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Briefcase, MapPin, TrendingUp } from "lucide-rea
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { RoleApplicationForm } from "@/components/role-application-form"
+import { QuickApplyIndicator } from "@/components/quick-apply-indicator"
 import { StickyApplyCta } from "@/components/sticky-apply-cta"
 import { RoleShareControls } from "@/components/role-share-controls"
 import { opportunities, isLiveVacancy, isShareable, getRoleTypeLabel, getApplyCtaLabel } from "@/lib/opportunities"
@@ -97,7 +98,7 @@ export default function RolePage({ params }: RolePageProps) {
     <div className="min-h-screen bg-white">
       <SiteHeader />
 
-      <main className="ion-header-offset ion-page-enter pt-20">
+      <main className="ion-role-detail ion-header-offset ion-page-enter pt-20">
         {/* Header: identity, quick facts, primary CTA — grouped into one
             coherent editorial surface near the top */}
         <section className="ion-job-hero ion-liquid-hero ion-liquid-hero--detail relative overflow-hidden border-b border-gray-100 px-6 pb-12 pt-7 md:pb-14 md:pt-9 lg:px-12 xl:pb-8 xl:pt-5">
@@ -124,6 +125,8 @@ export default function RolePage({ params }: RolePageProps) {
         <section className="ion-job-meta-region ion-page-canvas relative z-20 px-6 lg:px-12">
           <div className="container mx-auto max-w-3xl -translate-y-5 xl:max-w-4xl">
             <IonInteractiveSurface className="ion-job-meta-card rounded-2xl bg-white p-5 shadow-sm md:p-6 xl:p-4">
+              <div className="flex flex-col gap-3 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-4">
+                <div className="min-w-0">
               <dl className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 xl:gap-x-5 xl:gap-y-1.5">
                 <div className="flex items-center gap-1.5">
                   <MapPin className="h-4 w-4 text-gray-400" aria-hidden="true" />
@@ -155,6 +158,9 @@ export default function RolePage({ params }: RolePageProps) {
 
               {/* Only a genuine, explicitly shareable live vacancy gets public share controls. */}
               {isShareable(opportunity) && <RoleShareControls roleUrl={roleUrl} />}
+                </div>
+                <QuickApplyIndicator label={isLiveVacancy(opportunity) ? "Apply in under 60 seconds" : "Register interest in under 60 seconds"} />
+              </div>
             </IonInteractiveSurface>
           </div>
         </section>
@@ -264,6 +270,7 @@ export default function RolePage({ params }: RolePageProps) {
                 roleCategory={opportunity.sector}
                 roleLocation={opportunity.locationLabel}
                 roleType={roleType}
+                showQuickApply={false}
               />
             </div>
           </div>

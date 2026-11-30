@@ -1832,3 +1832,32 @@
 @media (max-width: 639px) {
   html[data-consent-open] .ion-salary-guide-prompt { display: none; }
 }
+
+
+/* Compact vacancy details, scoped to role pages rather than browser zoom. */
+@media (min-width: 1024px) {
+  .ion-role-detail .ion-job-hero { min-height: 8.75rem !important; padding-top: 0.625rem !important; padding-bottom: 1.5rem !important; }
+  .ion-role-detail .ion-density-job-title { font-size: 1.75rem !important; line-height: 1.17 !important; }
+  .ion-role-detail .ion-job-hero .container,
+  .ion-role-detail .ion-job-meta-region > .container,
+  .ion-role-detail .ion-job-body > .container,
+  .ion-role-detail #apply > .container { max-width: 50rem !important; }
+  .ion-role-detail .ion-job-meta-card { padding: 0.875rem !important; }
+  .ion-role-detail .ion-job-meta-card .ion-candidate-button { height: 2.25rem !important; margin-top: 0.5rem !important; padding-inline: 1.125rem !important; font-size: 0.8125rem !important; }
+  .ion-role-detail .ion-job-meta-card .ion-candidate-button + div { margin-top: 0.625rem !important; }
+  .ion-role-detail .ion-quick-apply { max-width: 15rem; }
+  .ion-role-detail .ion-job-body { padding-top: 0 !important; padding-bottom: 1.25rem !important; }
+  .ion-role-detail .ion-job-body > .container > section + section { margin-top: 0.875rem !important; padding-top: 0.875rem !important; }
+  .ion-role-detail .ion-job-body h2 { margin-bottom: 0.5rem !important; }
+  .ion-role-detail .ion-job-body p,
+  .ion-role-detail .ion-job-body li { font-size: 0.875rem !important; line-height: 1.55 !important; }
+  .ion-role-detail .ion-job-body li + li { margin-top: 0.375rem !important; }
+  .ion-role-detail #apply { padding-block: 1.5rem !important; }
+  .ion-role-detail #apply > .container > :first-child { margin-bottom: 1rem !important; }
+  .ion-role-detail #apply .ion-density-section-heading-small { font-size: 1.25rem !important; }
+  .ion-role-detail #apply > .container > :first-child > p { font-size: 0.875rem !important; margin-top: 0.5rem !important; }
+  .ion-role-detail #apply > .container > :last-child { padding: 1rem !important; }
+  .ion-role-detail #apply form input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  .ion-role-detail #apply form select { height: 2.375rem !important; min-height: 2.375rem !important; }
+  .ion-role-detail #apply form label { margin-bottom: 0.25rem; }
+}
