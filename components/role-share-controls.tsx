@@ -3,9 +3,10 @@
 import { useState } from "react"
 import { Copy, Check, Linkedin } from "lucide-react"
 import { trackEvent } from "@/lib/analytics"
+import { SITE_URL } from "@/lib/site-config"
 
 interface RoleShareControlsProps {
-  /** Relative path, e.g. "/opportunities/cybersecurity-architect" — resolved to an absolute URL client-side. */
+  /** Relative path, e.g. "/opportunities/cybersecurity-architect" — resolved against the canonical production origin. */
   roleUrl: string
 }
 
@@ -19,7 +20,7 @@ export function RoleShareControls({ roleUrl }: RoleShareControlsProps) {
   const [copied, setCopied] = useState(false)
 
   function getAbsoluteUrl() {
-    return typeof window !== "undefined" ? `${window.location.origin}${roleUrl}` : roleUrl
+    return new URL(roleUrl, SITE_URL).toString()
   }
 
   async function handleCopyLink() {
