@@ -267,7 +267,7 @@ export default function RolePage({ params }: RolePageProps) {
                 roleCategory={opportunity.sector}
                 roleLocation={opportunity.locationLabel}
                 roleType={roleType}
-                showQuickApply={false}
+                showQuickApply={true}
               />
             </div>
           </div>
