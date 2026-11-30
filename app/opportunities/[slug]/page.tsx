@@ -105,6 +105,7 @@ export default function RolePage({ params }: RolePageProps) {
           <IonLiquidAtmosphere compact />
           <div className="ion-gradient-rule absolute top-0 left-0 right-0 opacity-60" aria-hidden="true" />
           <div className="relative z-10 container mx-auto max-w-3xl xl:max-w-4xl">
+            <div className="ion-role-kicker-row">
             <Link
               href="/opportunities"
               className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ion-teal focus-visible:ring-offset-2 rounded-sm"
@@ -114,20 +115,12 @@ export default function RolePage({ params }: RolePageProps) {
             </Link>
 
             <p className="ion-card-eyebrow mt-5 xl:mt-3">{opportunity.sector}</p>
+            </div>
             <h1 className="ion-density-job-title font-display mt-2 text-3xl font-bold text-gray-900 md:text-4xl xl:mt-1.5 xl:text-[1.75rem] text-balance">
               {opportunity.title}
             </h1>
             <span className="ion-heading-underline ion-heading-underline--gradient mt-3 xl:mt-2" aria-hidden="true" />
-
-          </div>
-        </section>
-
-        <section className="ion-job-meta-region ion-page-canvas relative z-20 px-6 lg:px-12">
-          <div className="container mx-auto max-w-3xl -translate-y-5 xl:max-w-4xl">
-            <IonInteractiveSurface className="ion-job-meta-card rounded-2xl bg-white p-5 shadow-sm md:p-6 xl:p-4">
-              <div className="flex flex-col gap-3 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-4">
-                <div className="min-w-0">
-              <dl className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 xl:gap-x-5 xl:gap-y-1.5">
+            <dl className="ion-role-facts flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 xl:gap-x-5 xl:gap-y-1.5">
                 <div className="flex items-center gap-1.5">
                   <MapPin className="h-4 w-4 text-gray-400" aria-hidden="true" />
                   <dt className="sr-only">Location</dt>
@@ -146,6 +139,16 @@ export default function RolePage({ params }: RolePageProps) {
                   </div>
                 )}
               </dl>
+
+          </div>
+        </section>
+
+        <section className="ion-job-meta-region ion-page-canvas relative z-20 px-6 lg:px-12">
+          <div className="ion-role-action-shell container mx-auto max-w-3xl -translate-y-5 xl:max-w-4xl">
+            <IonInteractiveSurface className="ion-job-meta-card rounded-2xl bg-white p-5 shadow-sm md:p-6 xl:p-4">
+              <div className="ion-role-action-layout flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div className="ion-role-actions min-w-0">
+
 
               <a
                 id="top-apply-cta"
@@ -213,8 +216,8 @@ export default function RolePage({ params }: RolePageProps) {
             divider above it (from the second section on) so the copy reads
             as distinct blocks rather than one continuous stretch of text. */}
         <section className="ion-job-body px-6 pb-6 pt-8 md:pb-8 md:pt-10 lg:px-12 xl:pt-3">
-          <div className="container mx-auto max-w-3xl space-y-10 xl:max-w-4xl xl:space-y-6">
-            <section>
+          <div className="ion-role-description-grid container mx-auto max-w-3xl space-y-10 xl:max-w-4xl xl:space-y-6">
+            <section className="ion-role-overview">
               <h2 className="ion-card-eyebrow mb-3">Overview</h2>
               <p className="text-base leading-relaxed text-gray-600">{opportunity.overview}</p>
             </section>

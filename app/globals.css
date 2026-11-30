@@ -1861,3 +1861,51 @@
   .ion-role-detail #apply form select { height: 2.375rem !important; min-height: 2.375rem !important; }
   .ion-role-detail #apply form label { margin-bottom: 0.25rem; }
 }
+
+
+/* Editorial role detail: show the substance of the JD before the fold.
+   Do not use zoom or change shared site typography. */
+.ion-role-detail .ion-role-facts { margin-top: 0.75rem; }
+@media (min-width: 1024px) {
+  .ion-role-detail .ion-job-hero { min-height: 0 !important; padding: 0.625rem 1.5rem 0.75rem !important; }
+  .ion-role-detail .ion-job-hero .container,
+  .ion-role-detail .ion-job-meta-region > .container,
+  .ion-role-detail .ion-job-body > .container,
+  .ion-role-detail #apply > .container { max-width: 68rem !important; }
+  .ion-role-detail .ion-role-kicker-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.875rem; }
+  .ion-role-detail .ion-role-kicker-row > a { font-size: 0.75rem; line-height: 1.3; }
+  .ion-role-detail .ion-role-kicker-row .ion-card-eyebrow { margin: 0 !important; font-size: 0.6875rem; }
+  .ion-role-detail .ion-density-job-title { font-size: 1.5rem !important; line-height: 1.2 !important; margin-top: 0.375rem !important; }
+  .ion-role-detail .ion-job-hero .ion-heading-underline { display: none; }
+  .ion-role-detail .ion-role-facts { margin-top: 0.375rem; font-size: 0.75rem; gap: 0.25rem 0.875rem; }
+  .ion-role-detail .ion-role-facts svg { width: 0.875rem; height: 0.875rem; }
+  .ion-role-detail .ion-job-meta-region { padding: 0.5rem 1.5rem !important; background: white; }
+  .ion-role-detail .ion-role-action-shell { transform: none !important; }
+  .ion-role-detail .ion-job-meta-card { padding: 0.5rem 0.625rem !important; border-radius: 0.625rem !important; box-shadow: 0 2px 8px rgba(31,45,70,0.07); }
+  .ion-role-detail .ion-job-meta-card::before { height: 2px; }
+  .ion-role-detail .ion-role-action-layout { gap: 0.5rem; flex-wrap: wrap; }
+  .ion-role-detail .ion-role-actions { display: flex; flex: 1 1 auto; align-items: center; flex-wrap: wrap; gap: 0.375rem; }
+  .ion-role-detail .ion-job-meta-card .ion-candidate-button { margin: 0 !important; min-height: 2rem !important; height: 2rem !important; padding-inline: 0.875rem !important; border-radius: 0.5rem !important; font-size: 0.75rem !important; }
+  .ion-role-detail .ion-role-actions > div { margin: 0 !important; gap: 0.375rem !important; }
+  .ion-role-detail .ion-role-actions > div > a,
+  .ion-role-detail .ion-role-actions > div > button { min-height: 2rem !important; padding: 0.375rem 0.625rem !important; gap: 0.375rem !important; font-size: 0.6875rem !important; white-space: nowrap; }
+  .ion-role-detail .ion-role-actions > div > span[role="status"]:empty { display: none; }
+  .ion-role-detail .ion-quick-apply { max-width: none; padding: 0.25rem 0.5rem; gap: 0.375rem; border: 0; background: transparent; }
+  .ion-role-detail .ion-quick-apply > div:first-child,
+  .ion-role-detail .ion-quick-apply .ion-application-icon-flip,
+  .ion-role-detail .ion-quick-apply .ion-application-icon-logo svg { width: 1.75rem; height: 1.75rem; }
+  .ion-role-detail .ion-quick-apply .ion-application-icon-clock svg { width: 1.125rem; height: 1.125rem; }
+  .ion-role-detail .ion-quick-apply p:first-child { font-size: 0.75rem; line-height: 1.25; }
+  .ion-role-detail .ion-quick-apply p + p { margin-top: 0.125rem; font-size: 0.6875rem; line-height: 1.15; }
+  .ion-role-detail .ion-job-body { padding: 0.625rem 1.5rem 1rem !important; }
+  .ion-role-detail .ion-role-description-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0.75rem 1.5rem !important; }
+  .ion-role-detail .ion-role-description-grid > .ion-role-overview { grid-column: 1 / -1; }
+  .ion-role-detail .ion-role-description-grid > section + section { margin: 0 !important; padding-top: 0.625rem !important; }
+  .ion-role-detail .ion-job-body h2 { margin-bottom: 0.375rem !important; font-size: 0.6875rem !important; }
+  .ion-role-detail .ion-job-body p,
+  .ion-role-detail .ion-job-body li { font-size: 0.8125rem !important; line-height: 1.45 !important; }
+  .ion-role-detail .ion-job-body li + li { margin-top: 0.25rem !important; }
+  .ion-role-detail .ion-job-body li > span { margin-top: 0.375rem; }
+  .ion-role-detail #apply { padding-block: 1rem !important; }
+  .ion-role-detail #apply > .container > :first-child { margin-bottom: 0.625rem !important; }
+}
