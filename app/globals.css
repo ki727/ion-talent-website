@@ -1933,3 +1933,46 @@
 @media (min-width: 1024px) {
   .ion-role-detail .ion-jd-bullets > li + li { margin-top: 0.25rem !important; }
 }
+
+
+/* Stable job action bar: no pointer-tracking movement on the card itself.
+   Keep matching button geometry regardless of the legacy desktop density rules. */
+.ion-role-detail .ion-job-meta-card {
+  position: relative;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+.ion-role-detail .ion-job-meta-card .ion-role-actions {
+  align-items: center;
+}
+.ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button + div {
+  margin-top: 0 !important;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button,
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > div > a,
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > div > button {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2rem !important;
+    min-height: 2rem !important;
+    margin: 0 !important;
+    padding: 0 0.625rem !important;
+    border-radius: 0.5rem !important;
+    line-height: 1 !important;
+    font-size: 0.6875rem !important;
+    font-weight: 600;
+    align-self: center;
+    white-space: nowrap;
+  }
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button {
+    padding-inline: 0.875rem !important;
+  }
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button:hover {
+    transform: none;
+  }
+}

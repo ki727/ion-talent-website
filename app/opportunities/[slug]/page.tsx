@@ -11,7 +11,6 @@ import { RoleShareControls } from "@/components/role-share-controls"
 import { opportunities, isLiveVacancy, isShareable, getRoleTypeLabel, getApplyCtaLabel } from "@/lib/opportunities"
 import { SITE_URL, SOCIAL_PREVIEW_IMAGE } from "@/lib/site-config"
 import { IonLiquidAtmosphere } from "@/components/ion-liquid-atmosphere"
-import { IonInteractiveSurface } from "@/components/ion-interactive-surface"
 
 const NETWORK_OG_DESCRIPTION =
   "Specialist and leadership opportunities across the GCC and UK, with international reach."
@@ -145,7 +144,7 @@ export default function RolePage({ params }: RolePageProps) {
 
         <section className="ion-job-meta-region ion-page-canvas relative z-20 px-6 lg:px-12">
           <div className="ion-role-action-shell container mx-auto max-w-3xl -translate-y-5 xl:max-w-4xl">
-            <IonInteractiveSurface className="ion-job-meta-card rounded-2xl bg-white p-5 shadow-sm md:p-6 xl:p-4">
+            <div className="ion-job-meta-card relative rounded-2xl bg-white p-5 shadow-sm md:p-6 xl:p-4">
               <div className="ion-role-action-layout flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
                 <div className="ion-role-actions min-w-0">
 
@@ -164,7 +163,7 @@ export default function RolePage({ params }: RolePageProps) {
                 </div>
                 <QuickApplyIndicator label={isLiveVacancy(opportunity) ? "Apply in under 60 seconds" : "Register interest in under 60 seconds"} />
               </div>
-            </IonInteractiveSurface>
+            </div>
           </div>
         </section>
 
