@@ -1975,3 +1975,25 @@
     transform: none;
   }
 }
+
+/* Phone-only role actions: consistent full-width touch targets. */
+@media (max-width: 639px) {
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button {
+    width: 100%;
+    margin-top: 0 !important;
+  }
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button + div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    margin-top: 0.5rem !important;
+  }
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > div > a,
+  .ion-role-detail .ion-job-meta-card .ion-role-actions > div > button {
+    width: 100%;
+    min-height: 44px;
+  }
+  .ion-role-detail .ion-role-actions > div > span[role="status"]:empty {
+    display: none;
+  }
+}
