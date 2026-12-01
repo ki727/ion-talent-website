@@ -56,16 +56,16 @@ export default function OpportunitiesPage() {
         {/* Hero — an editorial header surface (micro-label / title / lede)
             rather than a flat band, tied to the rest of the site with the
             same signature gradient rule. */}
-        <section className="ion-opportunities-hero ion-liquid-hero relative z-10 overflow-hidden border-b border-gray-100 px-6 py-8 shadow-sm md:py-10 lg:px-12 xl:py-6">
+        <section className="ion-opportunities-hero ion-liquid-hero relative z-10 overflow-hidden border-b border-gray-100 px-6 py-4 shadow-sm md:py-5 lg:px-12 xl:py-4">
           <IonLiquidAtmosphere />
           <div className="ion-gradient-rule absolute top-0 left-0 right-0 opacity-60" aria-hidden="true" />
           <div className="relative z-10 container mx-auto max-w-4xl text-center xl:max-w-[50rem]">
             <p className="ion-card-eyebrow">ION Talent Opportunities</p>
-            <h1 className="ion-density-page-title font-display mt-3 text-4xl font-bold text-gray-900 md:text-5xl xl:mt-2.5 xl:text-4xl text-balance">
+            <h1 className="ion-density-page-title font-display mt-2 text-4xl font-bold text-gray-900 md:text-5xl xl:mt-2.5 xl:text-4xl text-balance">
               Current and Upcoming Opportunities
             </h1>
-            <span className="ion-heading-underline ion-heading-underline--gradient mx-auto mt-4 xl:mt-3" aria-hidden="true" />
-            <p className="ion-density-lede mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600 xl:mt-3 xl:text-base">
+            <span className="ion-heading-underline ion-heading-underline--gradient mx-auto mt-2" aria-hidden="true" />
+            <p className="ion-density-lede mx-auto mt-2 max-w-3xl text-base leading-snug text-gray-600">
               Explore specialist opportunities across the GCC and international markets. Register your
               interest and we will contact you when your experience matches a relevant live requirement.
             </p>
@@ -73,7 +73,7 @@ export default function OpportunitiesPage() {
         </section>
 
         {/* Filters, cards and registration form */}
-        <section className="ion-density-section-tight px-6 pb-10 pt-6 md:pb-12 md:pt-8 lg:px-12 xl:pb-10 xl:pt-4">
+        <section className="ion-density-section-tight px-6 pb-10 pt-3 md:pb-12 md:pt-4 lg:px-12 xl:pb-10 xl:pt-3">
           <div className="container mx-auto max-w-6xl">
             <Suspense fallback={null}>
               <OpportunitiesClient />
