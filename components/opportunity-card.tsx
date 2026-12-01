@@ -1,17 +1,13 @@
 import Link from "next/link"
 import { MapPin, Briefcase, ArrowRight } from "lucide-react"
-import { getRoleTypeLabel, type Opportunity, type OpportunityStatus } from "@/lib/opportunities"
+import { getRoleTypeLabel, type Opportunity } from "@/lib/opportunities"
 import { IonInteractiveSurface } from "@/components/ion-interactive-surface"
 
 interface OpportunityCardProps {
   opportunity: Opportunity
 }
 
-const STATUS_STYLES: Record<OpportunityStatus, string> = {
-  "Talent Network": "border border-[#b9abef] bg-[#f2efff] text-[#5645c4]",
-  "Live Opportunity": "border border-[#67cfc4] bg-[#e5f8f5] text-[#006c85]",
-  Paused: "border border-[#c7b7ee] bg-[#f5f1ff] text-[#6b4fc2]",
-}
+const BADGE_STYLE = "border border-[#b9abef] bg-[#f2efff] text-[#5645c4]"
 
 /** Compact, LinkedIn-style role preview. Links straight to the dedicated role page. */
 export function OpportunityCard({ opportunity }: OpportunityCardProps) {
@@ -21,7 +17,7 @@ export function OpportunityCard({ opportunity }: OpportunityCardProps) {
       className="ion-opportunity-card ion-card-hairline relative flex flex-col overflow-hidden rounded-2xl p-4 shadow-sm xl:p-3"
     >
       <span
-        className={`mb-2 inline-block w-fit rounded-full px-2.5 py-0.5 text-xs font-medium xl:mb-1.5 ${STATUS_STYLES[opportunity.status]}`}
+        className={`mb-2 inline-block w-fit rounded-full px-2.5 py-0.5 text-xs font-medium xl:mb-1.5 ${BADGE_STYLE}`}
       >
         {getRoleTypeLabel(opportunity)}
       </span>
