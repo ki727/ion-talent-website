@@ -34,7 +34,7 @@ export function generateMetadata({ params }: RolePageProps): Metadata {
   // Every opportunity gets the same visual brand. Only verified live
   // vacancies retain JobPosting markup and the live-application CTA.
   const image = {
-    url: `${canonical}/opengraph-image?v=3`,
+    url: `${canonical}/opengraph-image?v=4`,
     width: 1200,
     height: 630,
     type: "image/png",
