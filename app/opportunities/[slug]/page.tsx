@@ -9,7 +9,7 @@ import { QuickApplyIndicator } from "@/components/quick-apply-indicator"
 import { StickyApplyCta } from "@/components/sticky-apply-cta"
 import { RoleShareControls } from "@/components/role-share-controls"
 import { opportunities, isLiveVacancy, isShareable, getApplicationRoleType, getApplyCtaLabel } from "@/lib/opportunities"
-import { SITE_URL } from "@/lib/site-config"
+import { SITE_URL, SOCIAL_PREVIEW_IMAGE } from "@/lib/site-config"
 import { IonLiquidAtmosphere } from "@/components/ion-liquid-atmosphere"
 
 const NETWORK_OG_DESCRIPTION =
@@ -31,15 +31,8 @@ export function generateMetadata({ params }: RolePageProps): Metadata {
   const canonical = `${SITE_URL}/opportunities/${opportunity.slug}`
   const socialTitle = `${opportunity.title} – ${opportunity.locationLabel} | ION Talent`
   const description = isLiveVacancy(opportunity) ? opportunity.description : NETWORK_OG_DESCRIPTION
-  // Every opportunity gets the same visual brand. Only verified live
-  // vacancies retain JobPosting markup and the live-application CTA.
-  const image = {
-    url: `${canonical}/opengraph-image?v=4`,
-    width: 1200,
-    height: 630,
-    type: "image/png",
-    alt: `${opportunity.title} | ${opportunity.locationLabel} | ION Talent`,
-  }
+  // Every page uses the same official ION Talent wordmark preview.
+  const image = SOCIAL_PREVIEW_IMAGE
   return {
     title: pageTitle,
     description,

@@ -5,7 +5,7 @@ import { ION_LOGO_SRC } from "@/lib/social-logo"
 export const runtime = "edge"
 const SIZE = { width: 1200, height: 630 }
 
-/** Clean, site-wide ION preview. The wordmark is sized for LinkedIn's compact card and square crops. */
+/** Clean, site-wide ION preview. The wordmark is sized for LinkedIn's compact landscape card. */
 export function GET() {
   return new ImageResponse(
     h(
@@ -22,8 +22,8 @@ export function GET() {
       },
       h("img", {
         src: ION_LOGO_SRC,
-        width: 580,
-        height: 119,
+        width: 1056,
+        height: 217,
         alt: "ION Talent",
         style: { objectFit: "contain" },
       }),
