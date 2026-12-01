@@ -1997,3 +1997,44 @@
     display: none;
   }
 }
+
+/* Touch devices: use a two-face 2D flip rather than relying on WebKit's
+   nested 3D/backface compositing inside rounded, clipped cards.
+   The original desktop flip and reduced-motion fallback remain unchanged. */
+@media (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  div.ion-application-icon-flip {
+    -webkit-animation: none;
+    animation: none;
+    -webkit-transform-style: flat;
+    transform-style: flat;
+    transform: none;
+  }
+  .ion-application-icon-flip > .ion-application-icon-clock,
+  .ion-application-icon-flip > .ion-application-icon-logo {
+    -webkit-backface-visibility: visible;
+    backface-visibility: visible;
+    transform: none;
+    transform-origin: center;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+  }
+  .ion-application-icon-flip > .ion-application-icon-clock {
+    animation-name: ion-mobile-icon-front;
+  }
+  .ion-application-icon-flip > .ion-application-icon-logo {
+    animation-name: ion-mobile-icon-back;
+  }
+}
+@keyframes ion-mobile-icon-front {
+  0%, 38%, 100% { transform: scaleX(1); opacity: 1; }
+  44% { transform: scaleX(0); opacity: 1; }
+  44.1%, 93.9% { transform: scaleX(0); opacity: 0; }
+  94% { transform: scaleX(0); opacity: 1; }
+}
+@keyframes ion-mobile-icon-back {
+  0%, 43.9%, 94.1%, 100% { transform: scaleX(0); opacity: 0; }
+  44%, 94% { transform: scaleX(0); opacity: 1; }
+  50%, 88% { transform: scaleX(1); opacity: 1; }
+}
