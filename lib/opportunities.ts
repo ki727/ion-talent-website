@@ -1111,10 +1111,8 @@ export function isShareable(opportunity: Opportunity): boolean {
   return isLiveVacancy(opportunity)
 }
 
-/** Badge text shown on cards and role-detail pages. */
-export function getRoleTypeLabel(opportunity: Opportunity): string {
-  if (opportunity.status === "Live Opportunity") return "Live Vacancy"
-  if (opportunity.status === "Paused") return "Paused"
+/** Consistent public-facing brand label shown on every opportunity card and detail page. */
+export function getRoleTypeLabel(_opportunity: Opportunity): string {
   return "ION Talent Network"
 }
 
