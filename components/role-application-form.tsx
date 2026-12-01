@@ -249,11 +249,12 @@ export function RoleApplicationForm({
         <LinkedinFollowLink
           source="candidate_success"
           iconClassName="h-6 w-6"
-          className="mx-auto mt-6 inline-flex w-full max-w-md items-center justify-center gap-3 rounded-xl bg-[#0A66C2] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#084F96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:w-auto sm:px-6 sm:text-base"
+          className="mx-auto mt-6 flex min-h-[56px] w-full max-w-sm items-center justify-center gap-3 rounded-xl bg-[#0A66C2] px-4 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#084F96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:px-6 sm:text-lg"
         >
-          <span>Follow us on LinkedIn for the latest opportunities</span>
+          <span>Follow us on LinkedIn</span>
           <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
         </LinkedinFollowLink>
+        <p className="mt-2 text-xs text-slate-300 sm:text-sm">New opportunities. Career updates.</p>
       </div>
     )
   }
