@@ -8,7 +8,7 @@ import { RoleApplicationForm } from "@/components/role-application-form"
 import { QuickApplyIndicator } from "@/components/quick-apply-indicator"
 import { StickyApplyCta } from "@/components/sticky-apply-cta"
 import { RoleShareControls } from "@/components/role-share-controls"
-import { opportunities, isLiveVacancy, isShareable, getRoleTypeLabel, getApplyCtaLabel } from "@/lib/opportunities"
+import { opportunities, isLiveVacancy, isShareable, getApplicationRoleType, getApplyCtaLabel } from "@/lib/opportunities"
 import { SITE_URL } from "@/lib/site-config"
 import { IonLiquidAtmosphere } from "@/components/ion-liquid-atmosphere"
 
@@ -54,7 +54,7 @@ export default function RolePage({ params }: RolePageProps) {
   if (!opportunity) notFound()
 
   const ctaLabel = isLiveVacancy(opportunity) ? "Apply" : "Register Interest"
-  const roleType = getRoleTypeLabel(opportunity)
+  const roleType = getApplicationRoleType(opportunity)
   const roleUrl = `/opportunities/${opportunity.slug}`
   // Matches the exact label used by the application form's own submit button.
   const stickyCtaLabel = getApplyCtaLabel(opportunity)
