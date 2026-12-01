@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     type: "website",
     url: SALARY_GUIDE_PAGE_URL,
     siteName: "ION Talent",
-    images: [`${SITE_URL}/salary-guide/opengraph-image`],
+    images: [`${SITE_URL}/salary-guide/opengraph-image?v=4`],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [`${SITE_URL}/salary-guide/opengraph-image`],
+    images: [`${SITE_URL}/salary-guide/opengraph-image?v=4`],
   },
 }
 
