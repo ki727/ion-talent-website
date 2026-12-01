@@ -3,9 +3,7 @@ import { createElement as h } from "react"
 import { ION_LOGO_SRC } from "@/lib/social-logo"
 
 export const runtime = "edge"
-export const size = { width: 1200, height: 630 }
-export const contentType = "image/png"
-export const alt = "ION Talent official wordmark"
+const SIZE = { width: 1200, height: 630 }
 
 /** Clean, site-wide ION preview. The wordmark is sized for LinkedIn's compact card and square crops. */
 export function GET() {
@@ -31,7 +29,7 @@ export function GET() {
       }),
     ),
     {
-      ...size,
+      ...SIZE,
       headers: { "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400" },
     },
   )
