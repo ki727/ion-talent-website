@@ -8,9 +8,9 @@ interface OpportunityCardProps {
 }
 
 const STATUS_STYLES: Record<OpportunityStatus, string> = {
-  "Talent Network": "border border-[#b9abef] bg-[#f2efff] text-[#5645c4]",
+  "Talent Network": "border border-[#67cfc4] bg-[#e5f8f5] text-[#006c85]",
   "Live Opportunity": "border border-[#67cfc4] bg-[#e5f8f5] text-[#006c85]",
-  Paused: "border border-[#c7b7ee] bg-[#f5f1ff] text-[#6b4fc2]",
+  Paused: "border border-[#67cfc4] bg-[#e5f8f5] text-[#006c85]",
 }
 
 /** Compact, LinkedIn-style role preview. Links straight to the dedicated role page. */
