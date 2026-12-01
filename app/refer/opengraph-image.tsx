@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og"
+import { ION_LOGO_SRC } from "@/lib/social-logo"
 
 export const runtime = "edge"
 export const size = { width: 1200, height: 630 }
@@ -26,6 +27,7 @@ export default function Image() {
           textAlign: "center",
         }}
       >
+        <img src={ION_LOGO_SRC} width={560} height={115} alt="ION Talent" style={{ objectFit: "contain", marginBottom: 20 }} />
         <div style={{ display: "flex", fontSize: 30, fontWeight: 600, color: TEAL_BRIGHT, letterSpacing: 2, textTransform: "uppercase" }}>
           ION Talent Referrals
         </div>

@@ -1,6 +1,36 @@
-import { SOCIAL_PREVIEW_PATH } from "@/lib/site-config"
+import { ImageResponse } from "next/og"
+import { createElement as h } from "react"
+import { ION_LOGO_SRC } from "@/lib/social-logo"
 
-/** Keep existing links to the former default preview image working. */
-export function GET(request: Request) {
-  return Response.redirect(new URL(SOCIAL_PREVIEW_PATH, request.url), 307)
+export const runtime = "edge"
+const SIZE = { width: 1200, height: 630 }
+
+/** Clean, site-wide ION preview. The wordmark is sized for LinkedIn's compact card and square crops. */
+export function GET() {
+  return new ImageResponse(
+    h(
+      "div",
+      {
+        style: {
+          width: "100%",
+          height: "100%",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: "#FFFFFF",
+        },
+      },
+      h("img", {
+        src: ION_LOGO_SRC,
+        width: 580,
+        height: 119,
+        alt: "ION Talent",
+        style: { objectFit: "contain" },
+      }),
+    ),
+    {
+      ...SIZE,
+      headers: { "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400" },
+    },
+  )
 }

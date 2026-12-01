@@ -25,11 +25,13 @@ export const metadata: Metadata = {
     type: "website",
     url: `${SITE_URL}/refer`,
     siteName: "ION Talent",
+    images: [`${SITE_URL}/refer/opengraph-image?v=4`],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
+    images: [`${SITE_URL}/refer/opengraph-image?v=4`],
   },
 }
 
