@@ -102,8 +102,8 @@ export const opportunities: Opportunity[] = [
     ],
     seniority: "Manager",
     salaryRange: "To be discussed",
-    description: "Regional business development opportunity focused on cybersecurity, compliance and professional assurance services across the GCC.",
-    overview: "ION Talent is inviting expressions of interest from experienced commercial professionals for a Dubai-based business development opportunity with a regional GCC remit. The role focuses on growing enterprise revenue through cybersecurity, compliance, certification and related professional services. We are particularly interested in individuals with an established regional network and a demonstrable record of winning new business.",
+    description: "Regional business development with a focus on enterprise cybersecurity, compliance and professional assurance services across the GCC.",
+    overview: "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced business development professionals specialising in cybersecurity and professional services for this Dubai-based opportunity. The remit focuses on enterprise revenue growth, strategic account development and new business acquisition across the region. A strong network of technology, risk and procurement decision-makers and a demonstrable record of securing complex B2B contracts are particularly valued.",
     responsibilities: [
       "Generate new business and develop strategic accounts across the GCC",
       "Identify opportunities for cybersecurity, information security, compliance and management-system assurance services",
@@ -135,9 +135,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "AED 500,000 – 900,000 per annum",
     description:
-      "Senior finance leadership opportunities for CFOs and Finance Directors across high-growth and enterprise organisations in the GCC.",
+      "Executive finance leadership across financial strategy, governance, capital allocation and business performance.",
     overview:
-      "ION Talent is building a network of senior finance leaders for current and upcoming CFO and Finance Director mandates across the GCC. Target organisations include listed entities, PE-backed growth companies, sovereign-linked entities and international businesses expanding into the region. Roles span all industry sectors with a concentration in technology, energy, real estate and financial services.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced CFOs and Finance Directors for opportunities in Abu Dhabi. The remit covers financial strategy, reporting, capital allocation, treasury and governance, working closely with executive leadership to drive sustainable growth. Experience leading complex finance functions and advising boards on commercial and investment decisions is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Own the full finance function: reporting, planning, treasury, tax and compliance",
       "Partner with the CEO and board on strategic and commercial decisions",
@@ -151,6 +151,7 @@ export const opportunities: Opportunity[] = [
       "Proven CFO or Finance Director tenure in a comparable organisation",
       "Strong GCC or MENA market exposure highly preferred",
       "Experience operating at board level with external stakeholders",
+      "Experience overseeing IFRS reporting, cash flow forecasting, capital allocation and financial controls across multiple entities",
     ],
     packageNotes:
       "Packages are structured as total annual compensation including base, performance bonus, benefits and allowances. Equity and LTIP components apply for certain executive mandates.",
@@ -168,9 +169,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "Competitive London market package",
     description:
-      "Financial control, consolidation and governance leadership roles across multinational and regional businesses in London.",
+      "Financial control, group consolidation, statutory reporting and governance across complex multi-entity businesses.",
     overview:
-      "ION Talent is building a network of experienced Financial Controllers for current and upcoming opportunities in London. Clients are undergoing growth, transformation and consolidation, and candidates with Big Four backgrounds and in-house controller experience in complex, multi-entity environments are particularly sought after.",
+      "As part of our ongoing recruitment activity in the UK, ION Talent is keen to engage with experienced Financial Controllers for opportunities in London. The remit covers financial reporting, group consolidation, internal controls and the development of efficient month-end processes. Professionals combining strong technical accounting knowledge with commercial judgement and experience in complex multi-entity environments are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead month-end close, group consolidation and statutory reporting",
       "Own internal controls, governance and audit relationships",
@@ -179,11 +180,12 @@ export const opportunities: Opportunity[] = [
       "Partner with FP&A and commercial teams on business performance",
     ],
     requirements: [
-      "ACA, ACCA, CPA or CMA qualified",
+      "ACA, ACCA, CIMA, CPA or equivalent professional qualification",
       "8+ years in financial control, preferably with Big Four grounding",
       "Strong IFRS knowledge and multi-entity consolidation experience",
       "ERP proficiency (SAP, Oracle or similar)",
       "UK statutory reporting and financial control experience preferred",
+      "Practical knowledge of UK GAAP (FRS 102) or IFRS, balance sheet reconciliations and audit readiness",
     ],
     packageNotes:
       "Competitive London-market salary and benefits, depending on employer and experience.",
@@ -201,9 +203,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 240,000 – 420,000 per annum",
     description:
-      "Commercial finance, planning and senior business partnering roles with high-growth regional and international organisations.",
+      "Financial planning, forecasting, scenario modelling and senior commercial business partnering.",
     overview:
-      "ION Talent is active across FP&A and commercial finance mandates for technology companies, real estate businesses and diversified regional conglomerates. Candidates who combine strong financial modelling skills with a commercial mindset and proven executive partnership experience are consistently in demand.",
+      "As part of our ongoing recruitment activity in the UK, ION Talent is keen to engage with experienced FP&A Managers and Directors for opportunities in London. The remit focuses on financial planning, performance reporting, scenario modelling and translating financial data into commercial decisions. Experience partnering with senior stakeholders in growing or complex businesses and improving planning and reporting capability is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead annual planning, rolling forecasts and budget cycles",
       "Build board-quality financial models and scenario analyses",
@@ -217,6 +219,7 @@ export const opportunities: Opportunity[] = [
       "Advanced financial modelling and Excel or BI tool proficiency",
       "Experience presenting analysis at ExCo or board level",
       "Technology sector or high-growth environment experience preferred",
+      "Experience with integrated three-statement models, variance analysis and planning platforms such as Anaplan, Adaptive Planning or equivalent",
     ],
     packageNotes:
       "Competitive base, target bonus 15–25%, full expatriate package for international candidates.",
@@ -234,9 +237,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 200,000 – 360,000 per annum",
     description:
-      "VAT, corporate tax, internal audit and financial risk and compliance roles across the GCC as regulatory complexity increases.",
+      "Corporate tax, VAT, internal audit and financial compliance across regulated and complex businesses.",
     overview:
-      "The introduction of corporate tax in the UAE and evolving tax regimes across Saudi Arabia and Qatar are generating sustained demand for tax, audit and compliance professionals. ION Talent places specialists in in-house roles and advisory-facing positions across financial services, technology and energy clients.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced tax, audit and financial compliance professionals for opportunities in Riyadh. The remit covers tax governance, regulatory reporting, internal controls and the identification and management of financial compliance risks. Practical experience interpreting Saudi regulatory requirements and advising commercial stakeholders is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Manage KSA corporate tax compliance, filings and planning",
       "Lead or support internal audit programmes and control frameworks",
@@ -249,6 +252,7 @@ export const opportunities: Opportunity[] = [
       "5+ years in tax, audit or financial compliance in the GCC",
       "Strong knowledge of KSA ZATCA, VAT and corporate tax regulations",
       "Big Four or major advisory firm background preferred",
+      "Knowledge of Zakat and e-invoicing requirements where relevant; CIA, CISA or ACCA beneficial for audit-focused profiles",
     ],
     packageNotes:
       "Market-rate packages with full statutory benefits. Roles span Big Four, boutique advisory and in-house positions.",
@@ -268,9 +272,9 @@ export const opportunities: Opportunity[] = [
     seniority: "VP / Head of",
     salaryRange: "AED 420,000 – 750,000 per annum",
     description:
-      "CISO and Head of Cybersecurity leadership roles for organisations investing in security transformation, resilience and governance across the GCC.",
+      "Enterprise cybersecurity strategy, operational resilience, security governance and executive risk leadership.",
     overview:
-      "Demand for senior cybersecurity leadership continues to outpace supply across the GCC. ION Talent is building a network of proven CISOs and Heads of Cybersecurity for financial services, government-linked entities, telcos, data centres and technology businesses at various stages of their security maturity journey.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced CISOs and Heads of Cybersecurity for opportunities in Riyadh. The remit covers enterprise security strategy, operational resilience, security operations and board-level risk governance. Senior leaders with a record of building security functions and delivering transformation in complex or regulated environments are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Define and own the enterprise cybersecurity strategy and roadmap",
       "Build, lead and mentor a high-performing security function",
@@ -284,6 +288,7 @@ export const opportunities: Opportunity[] = [
       "Demonstrated board-level engagement and stakeholder management",
       "Broad technical depth across SOC, architecture, GRC and IAM",
       "Experience in regulated industries or critical national infrastructure preferred",
+      "Experience aligning security programmes with Saudi NCA ECC, ISO 27001 or NIST CSF; familiarity with SAMA requirements where applicable",
     ],
     packageNotes:
       "Executive packages include substantial base, performance bonus, housing, schooling and medical. Equity upside available for technology company mandates.",
@@ -301,9 +306,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Specialist",
     salaryRange: "AED 280,000 – 480,000 per annum",
     description:
-      "Enterprise and cloud security architecture roles for specialists who can design and implement robust security frameworks at scale.",
+      "Enterprise and cloud security architecture, zero-trust design and security-by-design delivery.",
     overview:
-      "ION Talent is building a network of experienced cybersecurity architects for current and upcoming opportunities in Amsterdam, supporting clients undergoing cloud migration, data centre builds and digital transformation programmes. Both permanent and contract opportunities exist for professionals with deep architecture skills and vendor-neutral design experience.",
+      "As part of our ongoing recruitment activity in Europe, ION Talent is keen to engage with experienced Cybersecurity Architects for opportunities in Amsterdam. The remit focuses on secure enterprise and cloud architecture, risk-based technology design and integrating security controls into transformation programmes. Experience translating business and regulatory requirements into practical, scalable security solutions is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Design and own security architecture for enterprise and cloud environments",
       "Develop security standards, patterns and reference architectures",
@@ -317,6 +322,7 @@ export const opportunities: Opportunity[] = [
       "Deep expertise across cloud security (AWS, Azure or GCP)",
       "Strong understanding of zero-trust, SASE and micro-segmentation",
       "Experience in large-scale enterprise or public sector programmes preferred",
+      "Practical knowledge of IAM, network segmentation, threat modelling and cloud-native security controls; CCSP advantageous",
     ],
     packageNotes:
       "Permanent and fixed-term contract options. Contract rates typically USD 120–180 per day equivalent.",
@@ -334,9 +340,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Manager",
     salaryRange: "AED 200,000 – 320,000 per annum",
     description:
-      "Governance, risk and compliance professionals to build and manage information security programmes across regulated industries.",
+      "Information security governance, risk management, control assurance and regulatory compliance.",
     overview:
-      "Regulatory pressure from NCA Saudi and other regional frameworks is creating consistent demand for GRC and information security management professionals. ION Talent is building a network of GRC Managers and Analysts for current and upcoming opportunities in Riyadh, across financial services, government and technology clients.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced GRC and Information Security Managers for opportunities in Riyadh. The remit focuses on information security governance, control assurance, risk assessments and regulatory compliance. Professionals with practical experience embedding security frameworks and communicating risk to senior stakeholders are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Own the information security risk register and control framework",
       "Lead ISO 27001, NIST CSF and regulatory compliance programmes",
@@ -349,6 +355,7 @@ export const opportunities: Opportunity[] = [
       "5+ years in information security GRC",
       "Practical knowledge of UAE and KSA regulatory frameworks",
       "Strong written communication and executive reporting skills",
+      "Experience with Saudi NCA ECC, ISO 27001 ISMS, control testing and remediation tracking",
     ],
     packageNotes:
       "Competitive package including performance bonus and full medical cover.",
@@ -368,9 +375,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Specialist",
     salaryRange: "AED 300,000 – 520,000 per annum",
     description:
-      "Cloud architecture and infrastructure transformation roles across hyperscaler, hybrid and sovereign cloud environments in the GCC.",
+      "Cloud strategy, landing zone design, hybrid infrastructure and enterprise migration architecture.",
     overview:
-      "The GCC is experiencing a significant wave of hyperscaler investment, sovereign cloud build-out and enterprise cloud migration. ION Talent places Cloud and Solutions Architects with clients across financial services, government, energy and technology sectors, covering AWS, Azure and GCP workloads.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Cloud and Solutions Architects for opportunities in Dubai. The remit covers cloud architecture, infrastructure modernisation, secure landing zones and migration planning across enterprise environments. Experience balancing architecture quality, cost, resilience and delivery outcomes is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead cloud architecture design and migration strategy",
       "Produce landing zone designs, solution architectures and technical roadmaps",
@@ -384,6 +391,7 @@ export const opportunities: Opportunity[] = [
       "Multi-cloud and hybrid cloud design experience",
       "Strong skills in IaC (Terraform, Pulumi or CDK)",
       "Experience with data centre migration or cloud transformation programmes",
+      "Experience with identity, networking, cloud security, FinOps and architecture governance; TOGAF advantageous",
     ],
     packageNotes:
       "Packages reflect current cloud architecture supply shortage in the GCC. Contract options available for 6–12 month engagements.",
@@ -401,9 +409,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 380,000 – 620,000 per annum",
     description:
-      "Senior infrastructure and data centre leadership roles as the GCC invests billions in hyperscale, colocation and sovereign data centre capacity.",
+      "Critical infrastructure leadership across data centre delivery, capacity planning and operational resilience.",
     overview:
-      "ION Talent is working with hyperscale operators, national data centre programmes and major colocation providers to source experienced infrastructure and data centre leaders. Demand is concentrated in the UAE, with sovereign and hyperscale investment extending across the broader GCC.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced data centre infrastructure leaders for opportunities in Abu Dhabi. The remit covers critical infrastructure delivery, capacity planning, facilities operations and technical governance across complex data centre environments. Proven leadership of mission-critical engineering teams and large capital programmes is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead end-to-end delivery of large-scale data centre construction or expansion",
       "Manage critical facilities including power, cooling and physical security",
@@ -417,6 +425,7 @@ export const opportunities: Opportunity[] = [
       "Deep knowledge of power (UPS, generator, HV), cooling and fire suppression",
       "PMP, CDCP or equivalent certification preferred",
       "International or hyperscale operator experience strongly preferred",
+      "Experience with commissioning, redundancy design, uptime standards and capacity planning; Uptime Institute accreditation or CEng advantageous",
     ],
     packageNotes:
       "Senior packages reflect the scarcity of proven data centre delivery talent in the GCC.",
@@ -436,9 +445,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 320,000 – 540,000 per annum",
     description:
-      "Data engineering and analytics leadership roles at the intersection of modern data platforms, BI and AI readiness.",
+      "Data platform architecture, engineering leadership, analytics enablement and data governance.",
     overview:
-      "ION Talent is placing Data Engineering and Analytics Leads for clients building modern data platforms, lakehouse architectures and AI-ready data infrastructure across the GCC. Roles span technology, financial services, energy and government sectors.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Data Engineering and Analytics Leads for opportunities in Dubai. The remit focuses on building scalable data platforms, reliable pipelines and analytics capabilities that support commercial decision-making and AI adoption. Hands-on technical expertise combined with engineering leadership and effective business partnering is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead data engineering team across ingestion, transformation and serving layers",
       "Architect lakehouse or warehouse solutions on Databricks, Snowflake or BigQuery",
@@ -452,6 +461,7 @@ export const opportunities: Opportunity[] = [
       "Hands-on platform experience with Databricks, Snowflake or BigQuery",
       "Experience with dbt, Airflow or equivalent orchestration",
       "Knowledge of data mesh, DataOps and data governance best practices",
+      "Experience with data modelling, pipeline observability, CI/CD and platform cost optimisation; relevant cloud or Databricks certification advantageous",
     ],
     packageNotes:
       "Packages reflect strong market demand, with strong interest from international candidates.",
@@ -469,9 +479,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 380,000 – 640,000 per annum",
     description:
-      "AI and machine learning engineering leadership roles for specialists building production ML systems and LLM-powered applications.",
+      "Production machine learning, generative AI engineering, MLOps and technical team leadership.",
     overview:
-      "ION Talent is building a network of AI and ML engineering leaders for clients deploying production machine learning systems, generative AI products and decision intelligence platforms. Demand is high across financial services, technology platforms, government AI initiatives and energy analytics.",
+      "As part of our ongoing recruitment activity in the UK, ION Talent is keen to engage with experienced AI and Machine Learning Engineering Leads for opportunities in London. The remit covers production ML systems, generative AI applications, model deployment and the development of reliable engineering practices. Leaders who can translate experimentation into measurable product or business outcomes are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead teams designing, training and deploying production ML and LLM systems",
       "Own MLOps infrastructure, model lifecycle management and observability",
@@ -485,6 +495,7 @@ export const opportunities: Opportunity[] = [
       "Experience deploying models at scale on cloud infrastructure",
       "Familiarity with LLM fine-tuning, RAG pipelines and prompt engineering",
       "MSc or PhD in Computer Science, Statistics or related field preferred",
+      "Experience with model evaluation, monitoring, reproducibility and responsible deployment; MLflow, Kubernetes or equivalent tooling advantageous",
     ],
     packageNotes:
       "Highly competitive packages reflecting AI engineering talent scarcity. Equity available for growth-stage technology company mandates.",
@@ -504,22 +515,23 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 420,000 – 680,000 per annum",
     description:
-      "SAP S/4HANA transformation and programme leadership roles for large-scale enterprise implementations across government and energy clients.",
+      "SAP S/4HANA transformation leadership, programme governance and complex enterprise delivery.",
     overview:
-      "Saudi Arabia's Vision 2030 transformation agenda is driving a significant pipeline of SAP S/4HANA and enterprise technology programmes. ION Talent is placing SAP Programme Directors and Delivery Leads for national entities, energy companies and sovereign wealth fund portfolio businesses.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced SAP Programme Directors for opportunities in Riyadh. The remit focuses on enterprise SAP transformation, delivery governance, business readiness and managing complex implementation partners. A track record of delivering multi-workstream SAP programmes and engaging executive stakeholders is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
-      "Lead end-to-end SAP S/4HANA or Oracle ERP transformation programmes",
+      "Lead end-to-end SAP S/4HANA transformation programmes",
       "Manage SI relationships, programme governance and executive reporting",
       "Own scope, budget, schedule and risk across complex multi-workstream programmes",
       "Drive business change management and user adoption",
       "Build and lead high-performing programme delivery teams",
     ],
     requirements: [
-      "15+ years in enterprise technology, minimum 5 delivering SAP or Oracle programmes",
+      "15+ years in enterprise technology, minimum 5 delivering SAP transformation programmes",
       "Proven track record leading programmes exceeding AED 50M in value",
       "PMP, Prince2 or SAP Activate certified",
       "GCC market experience strongly preferred",
       "Arabic language skills an advantage for Saudi Arabia mandates",
+      "Experience with S/4HANA migration, fit-to-standard design, data migration, cutover and business readiness; SAP Activate knowledge advantageous",
     ],
     packageNotes:
       "Packages reflect high programme complexity and KSA market premiums. Contract day rates available for interim mandates.",
@@ -537,9 +549,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Specialist",
     salaryRange: "AED 320,000 – 520,000 per annum",
     description:
-      "Oracle Fusion, EBS and Cloud implementation and architecture roles for regional and multinational enterprise clients.",
+      "Oracle Fusion Cloud and EBS solution leadership, functional design and ERP transformation.",
     overview:
-      "ION Talent places Oracle ERP specialists — from solution architects and functional leads to programme managers — across clients running transformations on Oracle Fusion Cloud, EBS and Oracle SCM. Demand is consistent across financial services, manufacturing, real estate and government sectors.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Oracle ERP and Cloud Leads for opportunities in Dubai. The remit covers Oracle platform transformation, functional and technical solution design, integrations and implementation delivery. Professionals who can align complex enterprise requirements with effective Oracle solutions are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead Oracle Fusion or EBS implementation workstreams",
       "Configure and extend Oracle modules including Finance, SCM and HCM",
@@ -551,6 +563,7 @@ export const opportunities: Opportunity[] = [
       "Hands-on experience with Oracle Fusion Cloud preferred",
       "Oracle Cloud certification in at least one functional module",
       "GCC project experience advantageous",
+      "Experience with Oracle Integration Cloud, reporting, data migration and testing; Oracle Fusion Cloud certification in relevant modules advantageous",
     ],
     packageNotes:
       "Permanent and contract options. Strong contract market for Oracle resources on active implementations.",
@@ -570,9 +583,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 350,000 – 600,000 OTE per annum",
     description:
-      "Enterprise software sales leadership roles for high-growth SaaS vendors scaling commercial operations across the GCC.",
+      "Enterprise SaaS revenue leadership, strategic accounts, complex sales cycles and commercial team development.",
     overview:
-      "ION Talent works with a growing number of enterprise SaaS, cloud and cybersecurity vendors building out their GCC sales organisations. We place Sales Directors and VP Sales candidates who can operate at the C-suite level, manage complex multi-stakeholder deals and build regional teams from the ground up.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Enterprise SaaS Sales Directors for opportunities in Dubai. The remit covers regional revenue growth, strategic account development, complex enterprise sales cycles and commercial team leadership. A strong record of quota attainment, executive-level relationships and building sustainable sales pipelines is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Own regional new business revenue targets for enterprise software or cloud products",
       "Develop and execute territory and account strategies for the UAE market",
@@ -586,6 +599,7 @@ export const opportunities: Opportunity[] = [
       "Experience selling complex SaaS, cloud infrastructure or cybersecurity solutions",
       "Existing GCC executive network across target verticals",
       "Arabic language skills highly advantageous",
+      "Experience with enterprise sales methodologies such as MEDDICC or Challenger, CRM forecasting, ARR and pipeline coverage metrics",
     ],
     packageNotes:
       "Base plus uncapped commission OTE. Equity or warrants available for VP-level roles with early-stage vendors.",
@@ -603,9 +617,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Specialist",
     salaryRange: "AED 240,000 – 420,000 OTE per annum",
     description:
-      "Pre-sales and solutions consulting roles bridging technical capability and commercial value for enterprise technology vendors.",
+      "Technical discovery, solution design, demonstrations and enterprise technology sales enablement.",
     overview:
-      "Enterprise technology vendors across cloud, cybersecurity, data and SaaS are competing hard for experienced pre-sales talent. ION Talent is building a network of Pre-Sales Consultants and Solutions Architects for current and upcoming opportunities in London, combining deep technical knowledge with strong commercial awareness and executive communication skills.",
+      "As part of our ongoing recruitment activity in the UK, ION Talent is keen to engage with experienced Pre-Sales Solutions Consultants for opportunities in London. The remit bridges technical solution design and commercial engagement, from discovery and demonstrations through proposals and proof-of-concept delivery. Professionals able to articulate technical value to senior business stakeholders are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead technical discovery, demonstrations and proof-of-concept engagements",
       "Produce proposals, RFP responses and technical architecture documents",
@@ -618,6 +632,7 @@ export const opportunities: Opportunity[] = [
       "Expertise in at least one of: cloud, cybersecurity, data or enterprise SaaS",
       "Excellent written and verbal communication skills at executive level",
       "Relevant vendor or platform certifications preferred",
+      "Experience with RFP/RFI responses, architecture workshops and technical validation; relevant AWS, Microsoft, Cisco or vendor certification advantageous",
     ],
     packageNotes: "Competitive base plus sales bonus. Full expatriate package for international candidates.",
   },
@@ -636,9 +651,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 420,000 – 700,000 per annum",
     description:
-      "Digital transformation and technology programme leadership for large-scale GCC delivery programmes spanning enterprise technology, cloud and operational change.",
+      "Enterprise technology transformation, multi-workstream delivery and executive programme governance.",
     overview:
-      "ION Talent places Technology Programme Directors across the GCC for national transformation initiatives, large IT delivery portfolios and complex multi-vendor programmes. Clients include government entities, sovereign wealth funds, utilities, banks and multinational organisations.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Technology Programme Directors for opportunities in Riyadh. The remit focuses on delivering complex technology portfolios, aligning vendors and internal teams and ensuring programme outcomes support wider business objectives. Experience managing significant budgets, dependencies and executive-level governance is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead delivery of complex multi-workstream technology transformation programmes",
       "Own programme governance, reporting, risk and issue management",
@@ -651,6 +666,7 @@ export const opportunities: Opportunity[] = [
       "Proven track record of delivering programmes over AED 100M in total value",
       "PMP, MSP or Prince2 Practitioner certification",
       "Strong GCC or MENA delivery experience preferred",
+      "Experience with portfolio prioritisation, dependency management, financial governance and benefits realisation; MSP or PgMP advantageous",
     ],
     packageNotes:
       "Senior packages reflect programme complexity and GCC demand. Long-term contract options available.",
@@ -668,9 +684,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 280,000 – 460,000 per annum",
     description:
-      "PMO establishment and leadership roles for organisations building or maturing their project and portfolio management capabilities.",
+      "Portfolio governance, PMO establishment, delivery assurance and executive reporting.",
     overview:
-      "ION Talent is placing PMO Leads and Heads of PMO across technology, government and financial services clients in the GCC. Candidates who can establish PMO functions from scratch, implement PPM tooling and drive delivery governance are particularly sought after.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced PMO Leads and Heads of PMO for opportunities in Riyadh. The remit covers portfolio governance, delivery standards, resource planning and clear reporting of programme performance. Experience establishing or improving PMO capability and embedding practical governance frameworks is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Establish and lead the enterprise or divisional PMO function",
       "Define project methodologies, standards, templates and governance frameworks",
@@ -683,6 +699,7 @@ export const opportunities: Opportunity[] = [
       "PMP, Prince2 or CAPM certified",
       "Experience establishing or maturing a PMO in a comparable organisation",
       "Strong stakeholder management and executive communication skills",
+      "Experience with RAID management, capacity planning, benefits tracking and portfolio dashboards; P3O or MoP certification advantageous",
     ],
     packageNotes: "Market-rate permanent packages with full GCC benefits.",
   },
@@ -701,9 +718,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "USD 200,000 – 350,000 per annum",
     description:
-      "Senior operations and engineering leadership for upstream, midstream and downstream oil and gas clients across the Arabian Peninsula.",
+      "Oil and gas operational leadership, asset integrity, HSE performance and production optimisation.",
     overview:
-      "ION Talent partners with NOCs, IOCs and oilfield services companies across Saudi Arabia to place experienced operations and engineering directors. Candidates with Arabian Gulf, deepwater or large-scale refinery experience are consistently in demand.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Oil and Gas Operations Directors for opportunities in Dammam. The remit covers operational performance, asset integrity, production optimisation and leadership of multidisciplinary engineering teams. Experience balancing safety, reliability and commercial outcomes in large-scale energy operations is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Oversee upstream, midstream or downstream operations and production targets",
       "Lead HSE performance, operational integrity and asset management",
@@ -716,6 +733,7 @@ export const opportunities: Opportunity[] = [
       "20+ years in oil and gas operations, minimum 5 at Director level",
       "Proven track record in a senior operations role with an NOC or major IOC",
       "GCC or MENA operational experience strongly preferred",
+      "Strong understanding of process safety, reliability and operational risk; NEBOSH, CEng or equivalent professional credentials advantageous",
     ],
     packageNotes:
       "Executive compensation including base, bonus, housing, schooling, flights and medical. USD packages for senior international mandates.",
@@ -733,9 +751,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 280,000 – 480,000 per annum",
     description:
-      "Engineering project management roles across energy, infrastructure and industrial sectors in the UAE.",
+      "Capital project delivery, engineering coordination, cost control and commissioning.",
     overview:
-      "ION Talent places experienced Engineering Project Managers for clients delivering capital infrastructure, utilities, energy and industrial projects across the GCC. Demand is strong for candidates with EPCM experience and familiarity with GCC project delivery environments.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Engineering Project Managers for opportunities in Abu Dhabi. The remit focuses on engineering and infrastructure delivery from feasibility and design through construction and commissioning. Experience coordinating multidisciplinary teams, managing contractors and controlling project cost, schedule and risk is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Manage engineering projects from feasibility through to commissioning",
       "Own project scope, cost, schedule, risk and quality",
@@ -748,6 +766,7 @@ export const opportunities: Opportunity[] = [
       "8+ years engineering project management experience",
       "EPCM or EPC background preferred",
       "GCC site and project delivery experience an advantage",
+      "Experience with Primavera P6 or MS Project, project controls, change management and contract administration; FIDIC knowledge advantageous",
     ],
     packageNotes: "Packages include site allowances and project-completion incentives.",
   },
@@ -766,9 +785,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 380,000 – 620,000 per annum",
     description:
-      "Senior supply chain and logistics leadership roles for retail, FMCG, industrial and healthcare clients across the GCC.",
+      "End-to-end supply chain strategy, procurement, demand planning and logistics optimisation.",
     overview:
-      "ION Talent places Supply Chain Directors for clients optimising regional supply chains, implementing digital supply chain platforms and building resilience across distribution, procurement and inventory management functions.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Supply Chain Directors for opportunities in Dammam. The remit covers procurement, logistics, demand planning, inventory performance and supply chain transformation. Leaders with a proven record of improving service levels, cost efficiency and operational resilience across complex supply networks are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead end-to-end supply chain strategy across procurement, logistics and distribution",
       "Own inventory optimisation, demand planning and S&OP processes",
@@ -782,6 +801,7 @@ export const opportunities: Opportunity[] = [
       "Proven regional supply chain transformation experience",
       "ERP and supply chain platform experience (SAP SCM, Oracle SCM or equivalent)",
       "GCC market knowledge preferred",
+      "Experience managing S&OP, supplier performance and inventory working capital; ASCM CSCP or CPIM and MCIPS advantageous",
     ],
     packageNotes: "Competitive packages benchmarked to GCC supply chain market rates.",
   },
@@ -800,9 +820,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "AED 480,000 – 780,000 per annum",
     description:
-      "Chief People Officer and HR Director roles for technology-led and high-growth organisations building modern people functions.",
+      "Executive people strategy, organisational design, talent management and HR transformation.",
     overview:
-      "ION Talent places CHROs and HR Directors for technology companies, PE-backed businesses and diversified regional groups investing in people, culture and talent capability. Candidates with experience in talent acquisition transformation, organisational design and HR technology adoption are in particularly high demand.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced CHROs and HR Directors for opportunities in Dubai. The remit focuses on people strategy, organisational effectiveness, leadership capability, workforce planning and HR transformation. Senior HR leaders who combine commercial understanding with experience developing high-performing people functions are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Define and deliver the people strategy aligned to business growth",
       "Lead talent acquisition, L&D, total rewards and people operations",
@@ -815,6 +835,7 @@ export const opportunities: Opportunity[] = [
       "15+ years in HR leadership, minimum 5 at Director or CHRO level",
       "Technology company or high-growth environment experience preferred",
       "Experience leading HR transformation and HRIS implementation",
+      "Experience with succession planning, total rewards, employment relations and HR platforms such as Workday or SAP SuccessFactors; UAE labour market knowledge advantageous",
     ],
     packageNotes: "Executive packages. Equity available for technology sector CHRO mandates.",
   },
@@ -833,9 +854,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "AED 500,000 – 850,000 per annum",
     description:
-      "General Counsel and Head of Legal roles for regional businesses requiring senior in-house legal leadership with strong commercial focus.",
+      "Senior in-house legal leadership, commercial contracts, corporate transactions and governance.",
     overview:
-      "ION Talent places General Counsel and Senior Legal Counsel for clients across financial services, technology, energy and real estate in the GCC. Candidates with dual GCC and international legal qualification and strong M&A, regulatory or commercial contracts experience are consistently sought.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced General Counsel and Heads of Legal for opportunities in Dubai. The remit covers corporate and commercial legal matters, transactions, governance and strategic legal risk management. Professionals with strong in-house judgement, experience advising executive leadership and the ability to manage complex external stakeholders are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Provide legal advice across commercial, corporate and regulatory matters",
       "Lead M&A, JV, financing and major contract negotiations",
@@ -848,6 +869,7 @@ export const opportunities: Opportunity[] = [
       "12+ years post-qualification experience including in-house exposure",
       "Strong M&A, corporate or commercial contracts background",
       "GCC legal experience or UAE/KSA regulatory knowledge preferred",
+      "Experience advising on cross-border transactions, corporate governance and regulatory matters; relevant UAE or international practising qualification advantageous",
     ],
     packageNotes: "Executive packages. Total compensation reflects current GCC legal market premiums.",
   },
@@ -866,9 +888,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "AED 600,000 – 1,000,000 per annum",
     description:
-      "CDO and Head of Digital roles for organisations accelerating digital transformation, platform modernisation and AI adoption.",
+      "Digital strategy, platform modernisation, customer experience, AI adoption and business transformation.",
     overview:
-      "ION Talent is sourcing Chief Digital Officers and senior digital leaders for clients in financial services, government, healthcare and retail who are investing heavily in digital transformation, customer experience and AI-enabled services across the GCC.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced digital transformation leaders for Chief Digital Officer and Head of Digital opportunities in Riyadh. The remit focuses on enterprise-wide digital strategy, technology modernisation, customer experience, AI adoption and business transformation. Senior executives with a demonstrable track record of leading complex transformation programmes and influencing strategic decisions at board level are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Define and own the digital transformation strategy and roadmap",
       "Lead digital product development, platform modernisation and CX initiatives",
@@ -882,6 +904,7 @@ export const opportunities: Opportunity[] = [
       "Strong executive presence and board-level communication",
       "P&L accountability for digital business units preferred",
       "GCC or emerging market experience highly valued",
+      "Experience defining digital operating models, product portfolios, transformation KPIs and investment priorities; MBA or relevant postgraduate qualification advantageous",
     ],
     packageNotes:
       "Executive packages with significant performance upside. Equity or co-investment available for senior digital mandates.",
@@ -899,9 +922,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Director",
     salaryRange: "AED 380,000 – 620,000 per annum",
     description:
-      "Business transformation and operating model change leadership for organisations undergoing restructuring, growth or technology-driven change.",
+      "Operating model redesign, strategic change delivery, transformation governance and benefits realisation.",
     overview:
-      "ION Talent places Business Transformation leaders for clients undertaking operating model redesign, post-merger integration, finance transformation and digitally-led organisational change. Strategy consulting alumni with in-house transformation experience are consistently in demand.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Business Transformation Programme Leads for opportunities in Riyadh. The remit focuses on operating model redesign, strategic change programmes, transformation governance and sustainable business outcomes. Professionals who combine structured problem-solving with practical delivery experience and senior stakeholder engagement are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Lead complex business transformation programmes across functions and geographies",
       "Define target operating models and transformation roadmaps",
@@ -914,6 +937,7 @@ export const opportunities: Opportunity[] = [
       "Big Four, MBB or Tier 1 strategy consulting background preferred",
       "Strong operating model design and change management capability",
       "MBA or equivalent advanced degree preferred",
+      "Experience with benefits realisation, business case development and organisational change; Prosci, PMP or MSP credentials advantageous",
     ],
     packageNotes: "Senior packages. Day-rate contract options for defined transformation engagements.",
   },
@@ -932,9 +956,9 @@ export const opportunities: Opportunity[] = [
     seniority: "VP / Head of",
     salaryRange: "AED 320,000 – 520,000 per annum",
     description:
-      "Talent acquisition leadership roles for fast-growing technology and regional businesses building best-in-class hiring capability.",
+      "Talent acquisition strategy, specialist hiring, workforce planning and recruitment transformation.",
     overview:
-      "ION Talent places Heads of Talent Acquisition for clients undergoing rapid headcount growth, RPO transformation and hiring infrastructure build. Technology companies, PE-backed businesses and regional conglomerates are active across this market.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Heads of Talent Acquisition for opportunities in Dubai. The remit covers recruitment strategy, specialist hiring delivery, workforce planning, employer branding and recruitment technology. Leaders with a track record of building scalable hiring teams and partnering with senior business stakeholders are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Own end-to-end talent acquisition strategy and delivery",
       "Build and manage in-house TA teams across technology and business functions",
@@ -947,6 +971,7 @@ export const opportunities: Opportunity[] = [
       "Experience building high-volume and specialist hiring programmes",
       "Strong knowledge of GCC labour markets and localisation requirements",
       "ATS implementation and TA technology experience",
+      "Experience with recruitment analytics, SLA management, direct sourcing and ATS platforms such as Workday or SAP SuccessFactors; CIPD or SHRM qualification advantageous",
     ],
     packageNotes: "Packages reflect current UAE market demand.",
   },
@@ -963,9 +988,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Manager",
     salaryRange: "AED 240,000 – 400,000 per annum",
     description:
-      "Treasury, funding and corporate finance roles for banks, corporates and sovereign entities across the UAE.",
+      "Liquidity management, funding strategy, treasury operations and financial risk management.",
     overview:
-      "ION Talent places treasury and corporate finance professionals across UAE-based banks, sovereign entities and large corporates. Demand is strongest for candidates with liquidity management, capital markets and FX risk experience.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced treasury and corporate finance professionals for opportunities in Dubai. The remit covers liquidity, funding, financial risk management, banking relationships and capital structure analysis. Professionals with strong analytical skills and experience managing complex treasury environments are particularly encouraged to register. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Manage liquidity, funding and cash management operations",
       "Execute FX hedging, interest rate and commodity risk strategies",
@@ -977,6 +1002,7 @@ export const opportunities: Opportunity[] = [
       "6+ years in treasury or corporate finance",
       "Bloomberg, Murex or Treasury Management System experience",
       "GCC banking or corporate treasury experience an advantage",
+      "Experience with cash flow forecasting, debt covenants, working capital and treasury controls; ACT, CTP, CFA or equivalent credentials advantageous",
     ],
     packageNotes: "Competitive packages. Financial services premium applies for banking-sector roles.",
   },
@@ -993,9 +1019,9 @@ export const opportunities: Opportunity[] = [
     seniority: "Senior Specialist",
     salaryRange: "AED 240,000 – 420,000 per annum",
     description:
-      "DevOps and platform engineering roles for technology companies and enterprises building cloud-native delivery capability.",
+      "Cloud-native infrastructure, CI/CD, infrastructure as code and developer platform engineering.",
     overview:
-      "ION Talent places experienced DevOps and Platform Engineers for clients modernising their software delivery pipeline, implementing GitOps practices and building internal developer platforms.",
+      "As part of our ongoing recruitment activity in the UK, ION Talent is keen to engage with experienced DevOps and Platform Engineers for opportunities in London. The remit focuses on cloud-native infrastructure, reliable software delivery, automation and developer experience. Hands-on engineering experience building secure, scalable platforms and improving production reliability is particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Design and maintain CI/CD pipelines, IaC and cloud infrastructure",
       "Build and operate Kubernetes-based platform services",
@@ -1007,6 +1033,7 @@ export const opportunities: Opportunity[] = [
       "Strong Kubernetes, Terraform, Helm and GitOps toolchain experience",
       "Experience with GitHub Actions, GitLab CI or equivalent",
       "Cloud certifications (AWS, Azure or GCP) preferred",
+      "Experience with observability, SLOs, incident response and secrets management; CKA, CKAD or relevant cloud certification advantageous",
     ],
     packageNotes: "Permanent and contract options, with strong interest from international candidates.",
   },
@@ -1023,9 +1050,9 @@ export const opportunities: Opportunity[] = [
     seniority: "VP / Head of",
     salaryRange: "AED 380,000 – 620,000 per annum",
     description:
-      "Enterprise risk and compliance leadership roles for financial services, technology and regulated industry clients in the GCC.",
+      "Enterprise risk management, regulatory compliance, financial crime controls and board-level reporting.",
     overview:
-      "ION Talent places Heads of Risk and Compliance for financial services, fintech, insurance and technology clients across the GCC. Candidates with DFSA, ADGM, SAMA or NCA regulatory framework experience are in strongest demand.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Heads of Risk and Compliance for opportunities in Abu Dhabi. The remit focuses on risk governance, regulatory compliance, control assurance and senior stakeholder reporting. Leaders with a record of strengthening risk frameworks within complex regulated organisations are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Own the enterprise risk management framework and compliance programme",
       "Manage regulatory relationships and filings across relevant jurisdictions",
@@ -1038,6 +1065,7 @@ export const opportunities: Opportunity[] = [
       "10+ years in risk or compliance, minimum 3 in a leadership role",
       "GCC regulatory framework knowledge (DFSA, ADGM, SAMA, NCA)",
       "Financial services or fintech sector experience preferred",
+      "Experience with risk appetite, KRIs, control testing and regulatory examinations; FRM, CAMS or ICA qualifications advantageous",
     ],
     packageNotes:
       "Packages reflect regulatory expertise premium in the GCC financial services market.",
@@ -1057,9 +1085,9 @@ export const opportunities: Opportunity[] = [
     seniority: "C-Suite / Executive",
     salaryRange: "Competitive executive package",
     description:
-      "Senior technology leadership opportunity for an experienced CIO to lead enterprise transformation, digital strategy and technology modernisation for a large, established organisation in Dubai.",
+      "Executive technology strategy, enterprise transformation, IT governance and operational modernisation.",
     overview:
-      "ION Talent is supporting a large, established local conglomerate in Dubai with the appointment of a Chief Information Officer. The CIO will lead the organisation's enterprise technology strategy and transformation agenda across a complex, diversified operating environment. The mandate will cover enterprise applications, cloud and infrastructure, cybersecurity, data and AI, architecture and technology operations, with responsibility for ensuring technology investment supports business growth, operational resilience and long-term transformation. The successful candidate will work closely with the executive leadership team and lead technology strategy across multiple business units.",
+      "As part of our ongoing recruitment activity across the GCC, ION Talent is keen to engage with experienced Chief Information Officers for opportunities in Dubai. The remit covers enterprise technology strategy, digital transformation, core platforms, infrastructure, cybersecurity, data and AI across complex business environments. Senior executives with a track record of aligning technology investment with commercial performance, operational resilience and long-term transformation are particularly valued. Profiles are welcomed for confidential consideration for current and upcoming opportunities.",
     responsibilities: [
       "Define and execute enterprise technology and digital strategy aligned with wider business objectives",
       "Advise the CEO, board and executive leadership team on technology investment, transformation and risk",
@@ -1078,6 +1106,7 @@ export const opportunities: Opportunity[] = [
       "Strong understanding of enterprise data platforms, analytics, AI, automation and modern technology operating models",
       "Bachelor's degree in Computer Science, Information Technology, Engineering, Business or a related discipline; MBA or relevant postgraduate qualification advantageous",
       "GCC or MENA experience highly preferred, although strong international candidates may also be considered",
+      "Experience with IT operating model design, portfolio governance, technology investment cases and service resilience; ITIL or COBIT knowledge advantageous",
     ],
     packageNotes:
       "Compensation and benefits will be discussed with shortlisted candidates and aligned with experience, scope of mandate and market benchmarks.",
