@@ -118,7 +118,7 @@ export default function RolePage({ params }: RolePageProps) {
               </a>
 
               {/* Public opportunity links may be shared without changing vacancy status. */}
-              {opportunity.status !== "Paused" && <RoleShareControls roleUrl={roleUrl} />}
+              {opportunity.status !== "Paused" && <RoleShareControls roleUrl={roleUrl} roleTitle={opportunity.title} />}
                 </div>
                 <QuickApplyIndicator label={isLiveVacancy(opportunity) ? "Apply in under 60 seconds" : "Register interest in under 60 seconds"} />
               </div>
