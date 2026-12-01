@@ -8,13 +8,13 @@
 export const SITE_URL = "https://www.iontalentgroup.com"
 
 /** One preview image for About and opportunity details, including square thumbnail crops. */
-export const SOCIAL_PREVIEW_PATH = "/brand/social-preview-v3.png"
+export const SOCIAL_PREVIEW_PATH = "/opengraph-image?v=4"
 export const SOCIAL_PREVIEW_IMAGE = {
   url: `${SITE_URL}${SOCIAL_PREVIEW_PATH}`,
   width: 1200,
   height: 630,
   type: "image/png",
-  alt: "ION Talent",
+  alt: "ION Talent official wordmark",
 }
 
 /** Public referral page — the only URL ever included in referral sharing actions. */
