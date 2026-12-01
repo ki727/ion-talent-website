@@ -1976,8 +1976,11 @@
   }
 }
 
-/* Phone-only role actions: consistent full-width touch targets. */
+/* Phone-only role actions: reassurance first, then full-width touch targets. */
 @media (max-width: 639px) {
+  .ion-role-detail .ion-role-action-layout > .ion-quick-apply {
+    order: -1;
+  }
   .ion-role-detail .ion-job-meta-card .ion-role-actions > .ion-candidate-button {
     width: 100%;
     margin-top: 0 !important;
@@ -2001,7 +2004,8 @@
 /* Touch devices: use a two-face 2D flip rather than relying on WebKit's
    nested 3D/backface compositing inside rounded, clipped cards.
    The original desktop flip and reduced-motion fallback remain unchanged. */
-@media (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+@media (max-width: 639px) and (prefers-reduced-motion: no-preference),
+       (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
   div.ion-application-icon-flip {
     -webkit-animation: none;
     animation: none;
@@ -2021,10 +2025,12 @@
     animation-fill-mode: both;
   }
   .ion-application-icon-flip > .ion-application-icon-clock {
-    animation-name: ion-mobile-icon-front;
+    -webkit-animation: ion-mobile-icon-front 4s ease-in-out infinite both;
+    animation: ion-mobile-icon-front 4s ease-in-out infinite both;
   }
   .ion-application-icon-flip > .ion-application-icon-logo {
-    animation-name: ion-mobile-icon-back;
+    -webkit-animation: ion-mobile-icon-back 4s ease-in-out infinite both;
+    animation: ion-mobile-icon-back 4s ease-in-out infinite both;
   }
 }
 @keyframes ion-mobile-icon-front {
