@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { SalaryGuideClient } from "@/components/salary-guide-client"
-import { SALARY_GUIDE_PAGE_URL, SITE_URL } from "@/lib/site-config"
+import { SALARY_GUIDE_PAGE_URL, SITE_URL, SOCIAL_PREVIEW_IMAGE } from "@/lib/site-config"
 
 const TITLE = "UAE & Saudi Arabia Salary Guide 2027 | ION Talent"
 const DESCRIPTION =
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     type: "website",
     url: SALARY_GUIDE_PAGE_URL,
     siteName: "ION Talent",
-    images: [`${SITE_URL}/salary-guide/opengraph-image?v=4`],
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [`${SITE_URL}/salary-guide/opengraph-image?v=4`],
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
 }
 

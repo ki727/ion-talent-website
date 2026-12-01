@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { ReferralDrawer } from "@/components/referral-drawer"
 import { ReferralShare } from "@/components/referral-share"
 import { CalendlyButton } from "@/components/calendly-button"
-import { SITE_URL } from "@/lib/site-config"
+import { SITE_URL, SOCIAL_PREVIEW_IMAGE } from "@/lib/site-config"
 
 const SOURCE = "referral_page"
 
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     type: "website",
     url: `${SITE_URL}/refer`,
     siteName: "ION Talent",
-    images: [`${SITE_URL}/refer/opengraph-image?v=4`],
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [`${SITE_URL}/refer/opengraph-image?v=4`],
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
 }
 
