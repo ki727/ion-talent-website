@@ -89,6 +89,40 @@ export const SENIORITIES: string[] = [
 
 export const opportunities: Opportunity[] = [
   {
+    id: "business-development-manager-industrial-solutions",
+    slug: "business-development-manager-industrial-solutions",
+    title: "Business Development Manager – Industrial Solutions",
+    status: "Talent Network",
+    function: "Technology Sales",
+    sector: "Industrial Engineering / Technology Sales",
+    locationLabel: "Dammam",
+    employmentLabel: "Permanent",
+    employmentTypes: [
+      "Permanent"
+    ],
+    seniority: "Manager",
+    salaryRange: "To be discussed",
+    description: "Technical business development and commercial growth across Saudi Arabia within the industrial engineering and technology sector.",
+    overview: "An exciting opportunity within an established multinational engineering and technology organisation with a strong international presence and an extensive portfolio of industrial solutions.\n\nThe opportunity is suited to an ambitious commercial professional looking to drive business growth across Saudi Arabia, develop strategic customer relationships and advance their career within a global engineering environment.",
+    responsibilities: [
+      "Drive business development and commercial growth across Saudi Arabia.",
+      "Identify new market opportunities and develop strategic customer relationships.",
+      "Manage complex technical sales engagements and commercial negotiations.",
+      "Develop relationships with industrial end users, OEMs and engineering partners.",
+      "Collaborate with international technical and commercial teams.",
+      "Contribute to regional sales strategies and market development."
+    ],
+    requirements: [
+      "6+ years of technical sales or business development experience.",
+      "Background in industrial electrical equipment, power distribution, automation or engineered solutions.",
+      "Strong knowledge of the Saudi Arabian industrial market.",
+      "Proven track record of revenue generation and customer development.",
+      "Degree in engineering or a related technical discipline preferred.",
+      "Fluency in English and Arabic."
+    ],
+    packageNotes: "Compensation and benefits to be discussed."
+  },
+  {
     id: "business-development-manager-cybersecurity",
     slug: "business-development-manager-cybersecurity",
     title: "Business Development Manager – Cybersecurity",
