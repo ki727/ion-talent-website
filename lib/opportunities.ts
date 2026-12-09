@@ -89,6 +89,42 @@ export const SENIORITIES: string[] = [
 
 export const opportunities: Opportunity[] = [
   {
+    "id": "senior-information-security-specialist-qatar",
+    "slug": "senior-information-security-specialist-qatar",
+    "title": "Senior Information Security Specialist – Qatarisation",
+    "status": "Talent Network",
+    "function": "Cybersecurity",
+    "sector": "Financial Services / Information Security",
+    "locationLabel": "Doha",
+    "employmentLabel": "Permanent",
+    "employmentTypes": [
+      "Permanent"
+    ],
+    "seniority": "Senior Specialist",
+    "salaryRange": "To be discussed",
+    "description": "Information security governance, cyber risk, regulatory compliance and security operations within the financial services sector in Qatar.",
+    "overview": "ION Talent is keen to engage with Qatari information security professionals for a Doha-based opportunity within the financial services sector.\n\nThe remit combines security governance, risk and compliance with technical security assurance and operational resilience. It would suit a hands-on specialist with experience protecting enterprise information assets and working with business and technology stakeholders in a regulated environment.",
+    "responsibilities": [
+      "Develop and maintain information security policies, control frameworks and governance reporting.",
+      "Conduct information security risk assessments, third-party security reviews and regulatory gap analyses.",
+      "Support incident response, vulnerability management, security testing and remediation activities.",
+      "Advise technology and business teams on security controls, data protection and secure project delivery.",
+      "Coordinate security awareness initiatives and report security risks and control effectiveness to relevant stakeholders.",
+      "Work with internal audit, compliance and technology teams to strengthen security assurance and regulatory alignment."
+    ],
+    "requirements": [
+      "Qatari nationals, in line with the Qatarisation focus of this opportunity.",
+      "5–7 years of relevant information security or cybersecurity experience.",
+      "Bachelor’s degree in Information Technology, Computer Science, Cybersecurity or a related discipline.",
+      "At least one relevant professional certification, such as CISSP, GIAC, CISA or CISM.",
+      "Practical knowledge of security frameworks such as ISO 27001, PCI DSS, COBIT or ITIL, with experience in risk and control assessments.",
+      "Familiarity with security monitoring, vulnerability assessment, incident response and enterprise security technologies.",
+      "Banking or financial services experience and knowledge of Qatar Central Bank requirements are preferred.",
+      "Strong stakeholder management and communication skills, with fluency in Arabic and English."
+    ],
+    "packageNotes": "Compensation and benefits to be discussed."
+  },
+  {
     id: "business-development-manager-industrial-solutions",
     slug: "business-development-manager-industrial-solutions",
     title: "Business Development Manager – Industrial Solutions",
